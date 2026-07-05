@@ -1,0 +1,6 @@
+get_next_line_subject.pdf
+*.out
+*.o
+.DS_Store
+hola.txt
+*/
